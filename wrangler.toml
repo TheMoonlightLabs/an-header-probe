@@ -1,0 +1,7 @@
+name = "an-app-header-probe"
+main = "src/index.js"
+compatibility_date = "2025-12-01"
+
+[[routes]]
+pattern = "app-header-probe.sorcora.com"
+custom_domain = true
